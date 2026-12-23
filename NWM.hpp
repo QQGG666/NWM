@@ -1,3 +1,9 @@
+#pragma once
+
+#include <torch/torch.h>
+#include <vector>
+#include <cstdint>
+
 struct NWMImpl: torch::nn::Module {
     double wall_value; 
     double d_near;      
